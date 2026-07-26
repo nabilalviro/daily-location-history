@@ -4,8 +4,9 @@ Technical Test – IT Programmer Intern
 Nama: Nabil Alviro Ghifari Putra
 
 
+==================================================
 FITUR UTAMA APLIKASI
-
+==================================================
 
 1. Pencatatan Lokasi Otomatis (24 Jam)
 Aplikasi dapat melakukan pencatatan lokasi secara otomatis setiap 24 jam di latar belakang tanpa pengguna harus membuka aplikasi.
@@ -32,7 +33,9 @@ Data riwayat tertentu dapat dihapus dengan melakukan swipe ke kiri pada item yan
 Pengguna dapat menghapus seluruh data riwayat lokasi melalui tombol hapus yang tersedia pada aplikasi.
 
 
+==================================================
 TUTORIAL PENGGUNAAN
+==================================================
 
 1. Persiapan Awal
 
@@ -73,7 +76,9 @@ Tekan tombol/icon hapus pada bagian atas aplikasi untuk membersihkan seluruh riw
 - Gunakan tombol "Cek Izin" pada aplikasi untuk memeriksa konfigurasi izin lokasi.
 
 
+==================================================
 CATATAN
+==================================================
 
 Aplikasi membutuhkan akses lokasi perangkat untuk menjalankan fitur pencatatan lokasi.
 
